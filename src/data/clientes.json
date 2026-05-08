@@ -1,0 +1,92 @@
+[
+  {
+    "id": "1001",
+    "nombre": "Alicia Torres",
+    "correo": "alicia.torres@cliente.com",
+    "telefono": "+5491167000001",
+    "empresa": "Logística Global SA",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "1002",
+    "nombre": "Bruno Rojas",
+    "correo": "bruno.rojas@cliente.com",
+    "telefono": "+5491167000002",
+    "empresa": "HealthTech Solutions",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "1003",
+    "nombre": "Camila Díaz",
+    "correo": "camila.diaz@cliente.com",
+    "telefono": "+5491167000003",
+    "empresa": "Retail Plus",
+    "estado": "inactivo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "1004",
+    "nombre": "Diego Molina",
+    "correo": "diego.molina@cliente.com",
+    "telefono": "+5491167000004",
+    "empresa": "ConstruApp SA",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "1005",
+    "nombre": "Elena Cruz",
+    "correo": "elena.cruz@cliente.com",
+    "telefono": "+5491167000005",
+    "empresa": "Finanzas Hoy",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "1006",
+    "nombre": "Fernando Vega",
+    "correo": "fernando.vega@cliente.com",
+    "telefono": "+5491167000006",
+    "empresa": "DataCorp",
+    "estado": "inactivo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "1007",
+    "nombre": "Gabriela Ortiz",
+    "correo": "gabriela.ortiz@cliente.com",
+    "telefono": "+5491167000007",
+    "empresa": "Servicios Integrales",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "1008",
+    "nombre": "Hugo Navarro",
+    "correo": "hugo.navarro@cliente.com",
+    "telefono": "+5491167000008",
+    "empresa": "Energía Verde",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "1009",
+    "nombre": "Inés Paredes",
+    "correo": "ines.paredes@cliente.com",
+    "telefono": "+5491167000009",
+    "empresa": "Marketing Digital",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "1010",
+    "nombre": "Javier Salazar",
+    "correo": "javier.salazar@cliente.com",
+    "telefono": "+5491167000010",
+    "empresa": "Consultoría PYME",
+    "estado": "inactivo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  }
+]

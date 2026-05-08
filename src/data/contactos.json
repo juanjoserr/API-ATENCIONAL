@@ -1,0 +1,111 @@
+[
+  {
+    "id": "2",
+    "nombre": "María Gómez",
+    "correo": "maria.gomez@atenciontotal.com",
+    "telefono": "+5491165432100",
+    "empresa": "AtenciónTotal",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "3",
+    "nombre": "Pablo Ramírez",
+    "correo": "pablo.ramirez@atenciontotal.com",
+    "telefono": "+5491133333333",
+    "empresa": "AtenciónTotal",
+    "estado": "inactivo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "4",
+    "nombre": "Carla Muñoz",
+    "correo": "carla.munoz@atenciontotal.com",
+    "telefono": "+5491144444444",
+    "empresa": "AtenciónTotal",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "6",
+    "nombre": "Lorena Mora",
+    "correo": "lorena.mora@atenciontotal.com",
+    "telefono": "+5491166666666",
+    "empresa": "AtenciónTotal",
+    "estado": "inactivo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "7",
+    "nombre": "Miguel Sánchez",
+    "correo": "miguel.sanchez@atenciontotal.com",
+    "telefono": "+5491177777777",
+    "empresa": "AtenciónTotal",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "8",
+    "nombre": "Natalia Fuentes",
+    "correo": "natalia.fuentes@atenciontotal.com",
+    "telefono": "+5491188888888",
+    "empresa": "AtenciónTotal",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "9",
+    "nombre": "Óscar Pinto",
+    "correo": "oscar.pinto@atenciontotal.com",
+    "telefono": "+5491199999999",
+    "empresa": "AtenciónTotal",
+    "estado": "inactivo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "10",
+    "nombre": "Silvia Vega",
+    "correo": "silvia.vega@atenciontotal.com",
+    "telefono": "+5491100000000",
+    "empresa": "AtenciónTotal",
+    "estado": "activo",
+    "createdAt": "2026-05-08T00:00:00.000Z"
+  },
+  {
+    "id": "02df746b-c977-4e36-b7cf-aad4b77ac431",
+    "nombre": "Test User",
+    "correo": "test@example.com",
+    "telefono": "+5491111111111",
+    "empresa": "Test SA",
+    "estado": "activo",
+    "createdAt": "2026-05-08T15:29:31.283Z"
+  },
+  {
+    "id": "475171f4-4e90-491c-a16a-e8eff1f3de96",
+    "nombre": "Test User",
+    "correo": "test@example.com",
+    "telefono": "+5491111111111",
+    "empresa": "Test SA",
+    "estado": "activo",
+    "createdAt": "2026-05-08T15:33:19.548Z"
+  },
+  {
+    "id": "02be54a5-33f4-4bf0-a892-b45edc0b1056",
+    "nombre": "Test User",
+    "correo": "test@example.com",
+    "telefono": "+5491111111111",
+    "empresa": "Test SA",
+    "estado": "activo",
+    "createdAt": "2026-05-08T15:33:44.290Z"
+  },
+  {
+    "id": "993e640d-b09f-48c4-a135-f08c616657cd",
+    "nombre": "Juan Jose",
+    "correo": "juanjose@gmail.com",
+    "telefono": "+51948864319",
+    "empresa": "Corporacion Sia",
+    "estado": "inactivo",
+    "createdAt": "2026-05-08T16:23:58.226Z",
+    "updatedAt": "2026-05-08T16:30:38.447Z"
+  }
+]
